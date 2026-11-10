@@ -1,0 +1,331 @@
+[
+  {
+    "combo": "1_pearson_zero_lag",
+    "desc": "Supervised Pearson (tau=0)",
+    "best_epoch": 10,
+    "train_loss": 0.1896804430460567,
+    "val_mean_mae": 0.5637445818621999,
+    "val_mean_rmse": 0.8084154374364875,
+    "val_mean_r": 0.9828342853857338,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 0.8837337894357707,
+      "rmse": 1.3666353130064315,
+      "r": 0.9853872744890108,
+      "waveform_r": 0.7991418242454529,
+      "est_median_bpm": 95.01224672966073,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 0.8837337894357707,
+        "rmse": 1.3666353130064315,
+        "r": 0.9853872744890108,
+        "waveform_r": 0.7991418242454529,
+        "est_median_bpm": 95.01224672966073,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.361121566632265,
+        "rmse": 0.46432828549330235,
+        "r": 0.9838176644846246,
+        "waveform_r": 0.811525821685791,
+        "est_median_bpm": 93.060997527754,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.44637838951856385,
+        "rmse": 0.5942827138097282,
+        "r": 0.9792979171835664,
+        "waveform_r": 0.8064293265342712,
+        "est_median_bpm": 86.85987086861088,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "2_pearson_ptt_lag",
+    "desc": "PTT Lag-Aligned Pearson (tau in [-3,+3])",
+    "best_epoch": 21,
+    "train_loss": 0.14205392068110143,
+    "val_mean_mae": 0.6958205979334163,
+    "val_mean_rmse": 1.074683739709994,
+    "val_mean_r": 0.9782314414556975,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 1.3600259803067456,
+      "rmse": 2.256171817716748,
+      "r": 0.9641289870228796,
+      "waveform_r": 0.5775874257087708,
+      "est_median_bpm": 95.42797271511927,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 1.3600259803067456,
+        "rmse": 2.256171817716748,
+        "r": 0.9641289870228796,
+        "waveform_r": 0.5775874257087708,
+        "est_median_bpm": 95.42797271511927,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.34708875657485105,
+        "rmse": 0.4576548607154257,
+        "r": 0.9842443479580587,
+        "waveform_r": 0.6870139241218567,
+        "est_median_bpm": 93.09755994581542,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.38034705691865206,
+        "rmse": 0.5102245406978085,
+        "r": 0.9863209893861542,
+        "waveform_r": 0.6968302726745605,
+        "est_median_bpm": 86.93031336515723,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "3_pearson_plus_band",
+    "desc": "Pearson + 0.5*L_Band",
+    "best_epoch": 22,
+    "train_loss": 0.19545321983431801,
+    "val_mean_mae": 0.5601110420034537,
+    "val_mean_rmse": 0.8234859109508962,
+    "val_mean_r": 0.9856229801430044,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 1.0059091143759682,
+      "rmse": 1.6155941079252707,
+      "r": 0.9814216257999523,
+      "waveform_r": 0.7954406142234802,
+      "est_median_bpm": 94.941407613331,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 1.0059091143759682,
+        "rmse": 1.6155941079252707,
+        "r": 0.9814216257999523,
+        "waveform_r": 0.7954406142234802,
+        "est_median_bpm": 94.941407613331,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.3414107316001407,
+        "rmse": 0.4415952857081751,
+        "r": 0.9856279297848617,
+        "waveform_r": 0.8266957402229309,
+        "est_median_bpm": 93.00236855293147,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.33301328003425257,
+        "rmse": 0.4132683392192425,
+        "r": 0.9898193848441995,
+        "waveform_r": 0.807753324508667,
+        "est_median_bpm": 86.96337262836617,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "4_pearson_plus_sinc",
+    "desc": "Pearson + 0.5*L_Band + 0.05*L_Sparse",
+    "best_epoch": 22,
+    "train_loss": 0.22611240793000623,
+    "val_mean_mae": 0.5641694609192222,
+    "val_mean_rmse": 0.8310571813386636,
+    "val_mean_r": 0.9855316264623696,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 1.0183288899949012,
+      "rmse": 1.6270569868597877,
+      "r": 0.9813719599731405,
+      "waveform_r": 0.7949109077453613,
+      "est_median_bpm": 94.9000723929254,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 1.0183288899949012,
+        "rmse": 1.6270569868597877,
+        "r": 0.9813719599731405,
+        "waveform_r": 0.7949109077453613,
+        "est_median_bpm": 94.9000723929254,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.34187348269884144,
+        "rmse": 0.4494284868584978,
+        "r": 0.9856166955237982,
+        "waveform_r": 0.8203994631767273,
+        "est_median_bpm": 93.00611241653829,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.3323060100639238,
+        "rmse": 0.4166860702977055,
+        "r": 0.9896062238901702,
+        "waveform_r": 0.808110237121582,
+        "est_median_bpm": 86.75086770606336,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "5_pearson_sinc_ode",
+    "desc": "Pearson + SiNC + 0.1*L_ODE",
+    "best_epoch": 22,
+    "train_loss": 0.22849384714201623,
+    "val_mean_mae": 0.555698713899642,
+    "val_mean_rmse": 0.8239583136075662,
+    "val_mean_r": 0.9859533693881253,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 0.9981649405071193,
+      "rmse": 1.6263993979485114,
+      "r": 0.9816636425388725,
+      "waveform_r": 0.8034892678260803,
+      "est_median_bpm": 94.89084467740683,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 0.9981649405071193,
+        "rmse": 1.6263993979485114,
+        "r": 0.9816636425388725,
+        "waveform_r": 0.8034892678260803,
+        "est_median_bpm": 94.89084467740683,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.34203740070725386,
+        "rmse": 0.43555806029473293,
+        "r": 0.9861107025379325,
+        "waveform_r": 0.8238954544067383,
+        "est_median_bpm": 92.93529540304002,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.3268938004845528,
+        "rmse": 0.4099174825794542,
+        "r": 0.9900857630875708,
+        "waveform_r": 0.8156076073646545,
+        "est_median_bpm": 86.88790876768465,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "6_full_guide_composite",
+    "desc": "Full Guide (Pearson + SiNC + ODE + 0.1*L_Motion)",
+    "best_epoch": 22,
+    "train_loss": 0.22807485024033464,
+    "val_mean_mae": 0.5612440236148796,
+    "val_mean_rmse": 0.827131120616644,
+    "val_mean_r": 0.9859008739517413,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 1.0237892244157194,
+      "rmse": 1.6372872324380905,
+      "r": 0.9812211703242418,
+      "waveform_r": 0.7918791770935059,
+      "est_median_bpm": 94.83629399636837,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 1.0237892244157194,
+        "rmse": 1.6372872324380905,
+        "r": 0.9812211703242418,
+        "waveform_r": 0.7918791770935059,
+        "est_median_bpm": 94.83629399636837,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.3331892381782594,
+        "rmse": 0.4324049927373882,
+        "r": 0.9865657417004978,
+        "waveform_r": 0.8192301988601685,
+        "est_median_bpm": 92.99140722401982,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.3267536082506596,
+        "rmse": 0.4117011366744535,
+        "r": 0.9899157098304844,
+        "waveform_r": 0.8088977336883545,
+        "est_median_bpm": 86.76083329472516,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  },
+  {
+    "combo": "7_full_plus_freq_target",
+    "desc": "Full Guide + 0.3*L_FreqTarget (HR-Anchored PSD)",
+    "best_epoch": 10,
+    "train_loss": 0.31485678883373436,
+    "val_mean_mae": 0.8517000999162277,
+    "val_mean_rmse": 1.5117943457838983,
+    "val_mean_r": 0.958223090143333,
+    "subject3": {
+      "subject": "subject3",
+      "mae": 1.7188572276873462,
+      "rmse": 3.4666089059899248,
+      "r": 0.9109525896028071,
+      "waveform_r": 0.7461116313934326,
+      "est_median_bpm": 95.64557556293683,
+      "ref_median_bpm": 94.3286854218853
+    },
+    "per_subject": [
+      {
+        "subject": "subject3",
+        "mae": 1.7188572276873462,
+        "rmse": 3.4666089059899248,
+        "r": 0.9109525896028071,
+        "waveform_r": 0.7461116313934326,
+        "est_median_bpm": 95.64557556293683,
+        "ref_median_bpm": 94.3286854218853
+      },
+      {
+        "subject": "subject16",
+        "mae": 0.3497474642524069,
+        "rmse": 0.4578847380446822,
+        "r": 0.9841902577063011,
+        "waveform_r": 0.7831928730010986,
+        "est_median_bpm": 93.01172845753896,
+        "ref_median_bpm": 93.01318896396234
+      },
+      {
+        "subject": "subject17",
+        "mae": 0.4864956078089299,
+        "rmse": 0.6108893933170875,
+        "r": 0.9795264231208907,
+        "waveform_r": 0.7399399876594543,
+        "est_median_bpm": 86.95489034238152,
+        "ref_median_bpm": 87.2566839386314
+      }
+    ]
+  }
+]

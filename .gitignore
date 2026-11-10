@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.egg-info/
+
+# Large local assets (re-download or place locally)
+subject3/vid.avi
+data/ubfc_features/
+
+# Optional generated caches (reproducible from code)
+# subject3/stage*.npz
