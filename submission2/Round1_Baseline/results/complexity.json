@@ -1,0 +1,47 @@
+{
+ "machine": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "torch_threads": 4
+ },
+ "stage1_ms_per_frame": {
+  "median": 6.890208518598229,
+  "p95": 7.425885752309113,
+  "n": 570
+ },
+ "stage1_fps_equivalent": 145.13348867465683,
+ "update_ms_cpu": {
+  "median": 4.521208931691945,
+  "p95": 4.839396441821009,
+  "n": 55
+ },
+ "update_ms_mps": {
+  "median": 4.6590829733759165,
+  "p95": 4.840808024164289,
+  "n": 55
+ },
+ "tcn_cost": {
+  "params": 204161,
+  "input_channels": 28,
+  "cpu_ms_per_window_median": 1.816708012484014,
+  "cpu_ms_per_window_p95": 1.94110595039092,
+  "threads": 4
+ },
+ "output_bytes_per_second": 39,
+ "e05_cost": {
+  "final": {
+   "params": 204161,
+   "input_channels": 28,
+   "cpu_ms_per_window_median": 1.7427290003979579,
+   "cpu_ms_per_window_p95": 1.9313270502607334,
+   "threads": 4
+  },
+  "previous": {
+   "params": 204161,
+   "input_channels": 28,
+   "cpu_ms_per_window_median": 1.7902709951158613,
+   "cpu_ms_per_window_p95": 1.8080919981002808,
+   "threads": 4
+  }
+ }
+}

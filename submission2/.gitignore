@@ -1,0 +1,6 @@
+# target_video.mp4 files (UBFC-rPPG subject 3) are not published here: the dataset licence forbids
+# redistributing faces, and the Baseline video (446 MB) exceeds GitHub's file limit. They are part of
+# the official SP Cup submission upload.
+*.mp4
+.DS_Store
+__pycache__/

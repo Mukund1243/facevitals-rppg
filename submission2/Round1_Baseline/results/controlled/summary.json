@@ -1,0 +1,88 @@
+{
+ "note": "Controlled: UBFC-rPPG (10 held-out subjects) and PURE (held-out persons 09-10).",
+ "protocol": "10 s windows, 1 s hop; HR = refined FFT peak (0.7-3 Hz) of the network pulse; reference = the same estimator on the contact PPG. MAE/RMSE/MAPE = mean over clips; r and Bland-Altman pooled over windows. Final model = data/stage4_final.pt; previous model = data/stage4_all50.pt; POS = no learning.",
+ "sets": {
+  "clean": {
+   "clips": 10,
+   "windows": 579,
+   "final_model_raw": {
+    "mae": 0.7205050349721918,
+    "rmse": 1.4109132225665297,
+    "mape": 0.7864922537012269,
+    "r": 0.9930426773919336,
+    "ba_bias": 0.19862988160729392,
+    "ba_loa_low": -3.4021671772565814,
+    "ba_loa_high": 3.799426940471169
+   },
+   "final_model_kalman": {
+    "mae": 0.7128481608948538,
+    "rmse": 1.3529682715516393,
+    "mape": 0.782827301075071,
+    "r": 0.9932840761151117,
+    "ba_bias": 0.16295425554369658,
+    "ba_loa_low": -3.376170959132036,
+    "ba_loa_high": 3.702079470219429
+   },
+   "previous_model_raw": {
+    "mae": 0.5728843987273448,
+    "rmse": 1.000939851449178,
+    "mape": 0.6376788573141653,
+    "r": 0.995409149582335,
+    "ba_bias": 0.07125010354391614,
+    "ba_loa_low": -2.854014463679412,
+    "ba_loa_high": 2.9965146707672443
+   },
+   "pos_no_learning": {
+    "mae": 2.130961319811118,
+    "rmse": 5.0401560585487255,
+    "mape": 2.2365834204465256,
+    "r": 0.8739975098887008,
+    "ba_bias": -1.7291810244963572,
+    "ba_loa_low": -19.517253446176053,
+    "ba_loa_high": 16.05889139718334
+   },
+   "final_model_raw_mae_ref_ok": 0.6422176959128251
+  },
+  "pure_test": {
+   "clips": 12,
+   "windows": 730,
+   "final_model_raw": {
+    "mae": 0.27735298075678677,
+    "rmse": 0.4060905278222076,
+    "mape": 0.45398628210552655,
+    "r": 0.9994375122362015,
+    "ba_bias": -0.02867750830161794,
+    "ba_loa_low": -1.1500746007061589,
+    "ba_loa_high": 1.092719584102923
+   },
+   "final_model_kalman": {
+    "mae": 0.2735436735598178,
+    "rmse": 0.3710558010991624,
+    "mape": 0.4456566910893757,
+    "r": 0.9996208451806716,
+    "ba_bias": 0.0009775303949810204,
+    "ba_loa_low": -0.9186134008594296,
+    "ba_loa_high": 0.9205684616493917
+   },
+   "previous_model_raw": {
+    "mae": 2.0712286010688525,
+    "rmse": 4.9267984471453135,
+    "mape": 3.4095789126583966,
+    "r": 0.8864602970796808,
+    "ba_bias": 1.5675531259461188,
+    "ba_loa_low": -15.65646104372713,
+    "ba_loa_high": 18.79156729561937
+   },
+   "pos_no_learning": {
+    "mae": 0.3444644964048756,
+    "rmse": 0.6000279456323625,
+    "mape": 0.5742201004818893,
+    "r": 0.9985572260499936,
+    "ba_bias": -0.03881190745117626,
+    "ba_loa_low": -1.823704070428524,
+    "ba_loa_high": 1.7460802555261712
+   },
+   "final_model_raw_mae_ref_ok": 0.26614884701687624
+  }
+ }
+}

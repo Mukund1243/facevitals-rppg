@@ -1,0 +1,7 @@
+model,run,loss,epochs_run,best_epoch,train_loss_epoch1,train_loss_best,train_loss_last,val_mae_best
+"UBFC+constraints, final loss (new)",new__s0,"{""base"": ""pearson"", ""dpearson"": 0.5, ""motion"": 0.1}",25,13,0.962831787864802,0.619498368968588,0.54815720912925,2.418216402001732
+"UBFC+constraints, final loss (new)",new__s1,"{""base"": ""pearson"", ""dpearson"": 0.5, ""motion"": 0.1}",30,18,0.9639177249766544,0.5893974726987876,0.5338054679624361,2.343971687634263
+"UBFC+constraints, final loss (new)",new__s2,"{""base"": ""pearson"", ""dpearson"": 0.5, ""motion"": 0.1}",26,14,0.9587758542254926,0.6210891311382569,0.5497956706658494,2.2990930231556286
+"UBFC+constraints, loss L1 (e03, reused)",no_pure__L1_deployed__s0,"""L1_deployed""",19,7,0.7119018898698902,0.4846906328970807,0.40881506923512767,2.549981478756897
+"UBFC+constraints, loss L1 (e03, reused)",no_pure__L1_deployed__s1,"""L1_deployed""",41,29,0.6930492862935139,0.38154643947759914,0.35384918994663583,2.418005051412451
+"UBFC+constraints, loss L1 (e03, reused)",no_pure__L1_deployed__s2,"""L1_deployed""",30,18,0.6815641888747852,0.41769188424429693,0.376003022593012,2.4518192813663098

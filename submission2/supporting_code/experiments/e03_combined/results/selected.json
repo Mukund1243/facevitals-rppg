@@ -1,0 +1,8 @@
+{
+  "loss_for_leave_one_out": "L1_deployed",
+  "val_score_by_loss": {
+    "L0_pearson": 1.7602397819515556,
+    "L1_deployed": 1.73608572143198,
+    "L3_freq_ce": 1.970144793617317
+  }
+}

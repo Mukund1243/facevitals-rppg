@@ -1,0 +1,63 @@
+{
+  "constraint_id": "C7_masked",
+  "label": "black_0",
+  "source_video": "/Volumes/My Passport/UBFC/DATASET_2/subject3/vid.avi",
+  "output_video": "/Volumes/My Passport/UBFC/CONSTRAINTS/C7_masked/DATASET_2/subject3/vid.mp4",
+  "ground_truth_source": "/Volumes/My Passport/UBFC/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_copy": "/Volumes/My Passport/UBFC/CONSTRAINTS/C7_masked/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_sha256": "3379a3558fe94e66a8f2fa7133d975d4b474dc70f7337b1b1cfca58194bb9469",
+  "ground_truth_unchanged": true,
+  "frames_in": 1801,
+  "frames_out": 1801,
+  "source_frames_ffprobe": 1801,
+  "fps_in": {
+    "rational": "29548271/1000000",
+    "float": 29.548271
+  },
+  "fps_out": {
+    "avg_frame_rate": "796385/26952",
+    "float": 29.548271
+  },
+  "width": 640,
+  "height": 480,
+  "duration_out_s": 60.951113,
+  "size_bytes": 27165286,
+  "bit_rate_bps": 3565517,
+  "params": {
+    "fill_value": 0,
+    "fill_mode": "black_0",
+    "nose_fit_t": 0.3809,
+    "cheek_offset_frac": -0.0191,
+    "asymmetry_frac": 0.006,
+    "jaw_pad_frac": 0.0406,
+    "edge_noise_prob": 0.3001,
+    "scatter_prob": 0.0336,
+    "smooth_alpha": 0.8,
+    "random_seed": [
+      202707,
+      25
+    ],
+    "occlusion_ratio_mean": 0.9759
+  },
+  "random_seed": [
+    202707,
+    25
+  ],
+  "encoder": {
+    "args": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "fast",
+      "-crf",
+      "12",
+      "-pix_fmt",
+      "yuv420p"
+    ],
+    "container": "mp4"
+  },
+  "face_missing_frames": 0,
+  "hr_reference_note": "Heart-rate reference is unchanged from original UBFC contact PPG ground truth.",
+  "occlusion_note": "Simulated C7 lower-face mask aligned to MediaPipe landmarks with randomized nose/cheek contour perturbation and solid 0 (black) or 255 (white) occlusion.",
+  "created_utc": "2026-11-14T05:20:20.116233+00:00"
+}

@@ -1,0 +1,1965 @@
+{
+  "checkpoint": "experiments/_cache/checkpoints/e08_roi_subsets/ubfc_only/seven_regions.pt",
+  "dataset_root": "/Volumes/My Passport/UBFC/CONSTRAINTS/OFFICIAL_EXPORT/Dataset/MultiPerson",
+  "caveat": "Targets are the 10 UBFC Dataset 2 test subjects, never used to train the checkpoint or to choose its epoch, loss or output. Bystanders come from the privacy-safe UBFC pool and may include training subjects; only the target's heart rate is scored as the result.",
+  "mean_kalman_mae": 4.970279258460834,
+  "mean_raw_mae": 4.96097043559357,
+  "mean_kalman_r": 0.6602897330785058,
+  "mean_center_inside": 1.0,
+  "mean_recall_iou_0.5": 0.0,
+  "total_id_changes": 0,
+  "total_swap_frames": 0,
+  "mean_leak_fraction": 0.06322490885158479,
+  "clips": [
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject14",
+      "frames": 1993,
+      "fps_file": 29.372,
+      "process_fps": 77.3,
+      "elapsed_s": 25.8,
+      "target_subject": "DATASET_2/subject14",
+      "target_ref_bpm": 71.744,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        },
+        {
+          "id": "DATASET_2/subject33",
+          "ref_bpm": 116.463
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 12.382721025858581,
+      "raw_rmse": 14.037450475418531,
+      "raw_r": 0.5167347114803637,
+      "kalman_mae": 10.965914448920056,
+      "kalman_rmse": 12.069468876347557,
+      "kalman_r": 0.47785148874723593,
+      "hr_windows": 55,
+      "mean_sqi": 0.6159025850901414,
+      "abort_windows": 0,
+      "track_frames": 1993,
+      "mean_iou": 0.3463819272011009,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 2,
+      "leak_tested": 37,
+      "leak_fraction": 0.05405405405405406,
+      "skipped_visibility": 0,
+      "detections": 3286,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.02,
+          "scored": true,
+          "mae": 2.416863682995423,
+          "rmse": 2.7695614010680187,
+          "r": 0.8606148014471998,
+          "raw_mae": 2.382882234730292,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject18",
+      "frames": 2034,
+      "fps_file": 29.748,
+      "process_fps": 74.39,
+      "elapsed_s": 27.3,
+      "target_subject": "DATASET_2/subject18",
+      "target_ref_bpm": 124.429,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        },
+        {
+          "id": "DATASET_2/subject49",
+          "ref_bpm": 86.506
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 3.278072128988097,
+      "raw_rmse": 4.513175054551895,
+      "raw_r": 0.8986692518978726,
+      "kalman_mae": 2.683443000890289,
+      "kalman_rmse": 3.019191964067146,
+      "kalman_r": 0.969075294003539,
+      "hr_windows": 56,
+      "mean_sqi": 0.7330515808884857,
+      "abort_windows": 0,
+      "track_frames": 2034,
+      "mean_iou": 0.425911325621487,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 43,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 3364,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.71,
+          "scored": true,
+          "mae": 5.290139755847059,
+          "rmse": 6.050149379163887,
+          "r": 0.7189904033062748,
+          "raw_mae": 5.390729525821974,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject22",
+      "frames": 2032,
+      "fps_file": 29.751,
+      "process_fps": 78.65,
+      "elapsed_s": 25.8,
+      "target_subject": "DATASET_2/subject22",
+      "target_ref_bpm": 103.842,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject31",
+          "ref_bpm": 76.878
+        },
+        {
+          "id": "DATASET_2/subject11",
+          "ref_bpm": 124.695
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.161905162145365,
+      "raw_rmse": 2.4643944891517453,
+      "raw_r": 0.9544475327758754,
+      "kalman_mae": 2.182973761813721,
+      "kalman_rmse": 2.5032164976671316,
+      "kalman_r": 0.9532788883262978,
+      "hr_windows": 56,
+      "mean_sqi": 0.5886359412469672,
+      "abort_windows": 0,
+      "track_frames": 2032,
+      "mean_iou": 0.3644482711091492,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 40,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 3347,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.2,
+          "scored": true,
+          "mae": 2.3041089873956087,
+          "rmse": 4.005404584379256,
+          "r": 0.47781419076721393,
+          "raw_mae": 11.224708473191152,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject3",
+      "frames": 1801,
+      "fps_file": 29.548,
+      "process_fps": 77.12,
+      "elapsed_s": 23.4,
+      "target_subject": "DATASET_2/subject3",
+      "target_ref_bpm": 94.014,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject20",
+          "ref_bpm": 128.924
+        },
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 5.623299031676807,
+      "raw_rmse": 9.645793853399143,
+      "raw_r": 0.46987485363836046,
+      "kalman_mae": 5.518996504520581,
+      "kalman_rmse": 9.490726784708443,
+      "kalman_r": 0.4821852680250614,
+      "hr_windows": 49,
+      "mean_sqi": 0.6507539863734398,
+      "abort_windows": 0,
+      "track_frames": 1801,
+      "mean_iou": 0.3539940030878481,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 3,
+      "leak_tested": 33,
+      "leak_fraction": 0.09090909090909091,
+      "skipped_visibility": 0,
+      "detections": 2897,
+      "bystanders": {
+        "b1": {
+          "present_s": 37.09,
+          "scored": true,
+          "mae": 1.4848030943407566,
+          "rmse": 1.9877574996685525,
+          "r": 0.7967976168869777,
+          "raw_mae": 1.5046621949010222,
+          "n": 18,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject30",
+      "frames": 2028,
+      "fps_file": 29.782,
+      "process_fps": 74.87,
+      "elapsed_s": 27.1,
+      "target_subject": "DATASET_2/subject30",
+      "target_ref_bpm": 97.67,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        },
+        {
+          "id": "DATASET_2/subject34",
+          "ref_bpm": 115.966
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.5236798089805603,
+      "raw_rmse": 3.6424182548910626,
+      "raw_r": 0.8560987958039377,
+      "kalman_mae": 2.271887958960234,
+      "kalman_rmse": 2.990209845122829,
+      "kalman_r": 0.9186109685528046,
+      "hr_windows": 56,
+      "mean_sqi": 0.6508498526737395,
+      "abort_windows": 0,
+      "track_frames": 2028,
+      "mean_iou": 0.36065564801885075,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 1,
+      "leak_tested": 34,
+      "leak_fraction": 0.029411764705882353,
+      "skipped_visibility": 0,
+      "detections": 3351,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.42,
+          "scored": true,
+          "mae": 2.7316156381817702,
+          "rmse": 2.8675494409162505,
+          "r": 0.8657698039047853,
+          "raw_mae": 2.7274408605556046,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject34",
+      "frames": 2035,
+      "fps_file": 29.976,
+      "process_fps": 75.22,
+      "elapsed_s": 27.1,
+      "target_subject": "DATASET_2/subject34",
+      "target_ref_bpm": 115.966,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject26",
+          "ref_bpm": 75.813
+        },
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.5109612023539407,
+      "raw_rmse": 4.590127669401788,
+      "raw_r": 0.30652115044033335,
+      "kalman_mae": 1.9010042303964176,
+      "kalman_rmse": 2.328236631722826,
+      "kalman_r": 0.4924493019369704,
+      "hr_windows": 56,
+      "mean_sqi": 0.6762139997053686,
+      "abort_windows": 0,
+      "track_frames": 2035,
+      "mean_iou": 0.3783763186174812,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 41,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 3359,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.17,
+          "scored": true,
+          "mae": 23.672059939085084,
+          "rmse": 24.0490921208167,
+          "r": -0.3348288030105281,
+          "raw_mae": 34.52609761864295,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject36",
+      "frames": 2052,
+      "fps_file": 29.907,
+      "process_fps": 75.49,
+      "elapsed_s": 27.2,
+      "target_subject": "DATASET_2/subject36",
+      "target_ref_bpm": 121.142,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject23",
+          "ref_bpm": 61.382
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.595044211729137,
+      "raw_rmse": 3.302333907040821,
+      "raw_r": 0.9401317145644479,
+      "kalman_mae": 2.427021979824812,
+      "kalman_rmse": 2.9959042596008882,
+      "kalman_r": 0.9570466675195889,
+      "hr_windows": 57,
+      "mean_sqi": 0.8291074612915411,
+      "abort_windows": 0,
+      "track_frames": 2052,
+      "mean_iou": 0.4072525525127736,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 41,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 3398,
+      "bystanders": {
+        "b1": {
+          "present_s": 45.01,
+          "scored": true,
+          "mae": 2.338425060682968,
+          "rmse": 3.52356755345372,
+          "r": 0.5067070325250264,
+          "raw_mae": 2.353066212468828,
+          "n": 25,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject42",
+      "frames": 2042,
+      "fps_file": 29.948,
+      "process_fps": 71.5,
+      "elapsed_s": 28.6,
+      "target_subject": "DATASET_2/subject42",
+      "target_ref_bpm": 97.341,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject8",
+          "ref_bpm": 112.574
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.2232507135803856,
+      "raw_rmse": 1.3768123592892187,
+      "raw_r": 0.9877350744191902,
+      "kalman_mae": 1.2252867153972853,
+      "kalman_rmse": 1.3786269007363368,
+      "kalman_r": 0.9877396967772076,
+      "hr_windows": 57,
+      "mean_sqi": 0.8669602711486721,
+      "abort_windows": 0,
+      "track_frames": 2042,
+      "mean_iou": 0.4170304337804992,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 11,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 3372,
+      "bystanders": {
+        "b1": {
+          "present_s": 44.41,
+          "scored": true,
+          "mae": 2.319736103617783,
+          "rmse": 4.455661473375386,
+          "r": -0.03451760641259141,
+          "raw_mae": 2.2940774903819543,
+          "n": 25,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject48",
+      "frames": 1956,
+      "fps_file": 28.768,
+      "process_fps": 73.35,
+      "elapsed_s": 26.7,
+      "target_subject": "DATASET_2/subject48",
+      "target_ref_bpm": 87.782,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject24",
+          "ref_bpm": 109.582
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 13.520684802693246,
+      "raw_rmse": 13.543554877071335,
+      "raw_r": 0.8820381342875938,
+      "kalman_mae": 14.756459269801105,
+      "kalman_rmse": 15.299312296684079,
+      "kalman_r": 0.40343896443331845,
+      "hr_windows": 54,
+      "mean_sqi": 0.6158860434062342,
+      "abort_windows": 0,
+      "track_frames": 1956,
+      "mean_iou": 0.34982883257653874,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 14,
+      "leak_tested": 40,
+      "leak_fraction": 0.35,
+      "skipped_visibility": 0,
+      "detections": 3206,
+      "bystanders": {
+        "b1": {
+          "present_s": 43.45,
+          "scored": true,
+          "mae": 11.114831130410279,
+          "rmse": 13.731939676829642,
+          "r": 0.05635023791126589,
+          "raw_mae": 13.124381606256227,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_moving_bystander",
+      "subject": "subject8",
+      "frames": 2022,
+      "fps_file": 29.888,
+      "process_fps": 55.68,
+      "elapsed_s": 36.3,
+      "target_subject": "DATASET_2/subject8",
+      "target_ref_bpm": 112.574,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject42",
+          "ref_bpm": 97.341
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.5633648069533734,
+      "raw_rmse": 5.21089966654074,
+      "raw_r": 0.24709100798039746,
+      "kalman_mae": 2.45309486882051,
+      "kalman_rmse": 4.871273628677499,
+      "kalman_r": 0.30160471567342656,
+      "hr_windows": 56,
+      "mean_sqi": 0.6796100437569417,
+      "abort_windows": 0,
+      "track_frames": 2022,
+      "mean_iou": 0.4227624317593333,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 2,
+      "leak_tested": 17,
+      "leak_fraction": 0.11764705882352941,
+      "skipped_visibility": 0,
+      "detections": 3328,
+      "bystanders": {
+        "b1": {
+          "present_s": 43.7,
+          "scored": true,
+          "mae": 1.3376731097118366,
+          "rmse": 1.514476281673317,
+          "r": 0.1251346517102722,
+          "raw_mae": 1.3348395943612037,
+          "n": 24,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject14",
+      "frames": 1993,
+      "fps_file": 29.372,
+      "process_fps": 52.29,
+      "elapsed_s": 38.1,
+      "target_subject": "DATASET_2/subject14",
+      "target_ref_bpm": 71.744,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        },
+        {
+          "id": "DATASET_2/subject33",
+          "ref_bpm": 116.463
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 11.523691227856082,
+      "raw_rmse": 12.638333278182408,
+      "raw_r": 0.6856948535470813,
+      "kalman_mae": 11.159531769019418,
+      "kalman_rmse": 12.274497225651462,
+      "kalman_r": 0.5894640507047169,
+      "hr_windows": 55,
+      "mean_sqi": 0.6098108102327909,
+      "abort_windows": 0,
+      "track_frames": 1993,
+      "mean_iou": 0.35619842287127484,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 0.9994982438534872,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 2,
+      "leak_tested": 53,
+      "leak_fraction": 0.03773584905660377,
+      "skipped_visibility": 0,
+      "detections": 3981,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.85,
+          "scored": true,
+          "mae": 2.1097805380967527,
+          "rmse": 2.4696470603207326,
+          "r": 0.9245364627091822,
+          "raw_mae": 2.100269471407979,
+          "n": 55,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject18",
+      "frames": 2034,
+      "fps_file": 29.748,
+      "process_fps": 64.51,
+      "elapsed_s": 31.5,
+      "target_subject": "DATASET_2/subject18",
+      "target_ref_bpm": 124.429,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        },
+        {
+          "id": "DATASET_2/subject49",
+          "ref_bpm": 86.506
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.6994877224753395,
+      "raw_rmse": 3.058247371138533,
+      "raw_r": 0.9662746880918316,
+      "kalman_mae": 2.705878938148078,
+      "kalman_rmse": 3.0669432085176767,
+      "kalman_r": 0.9659386004258995,
+      "hr_windows": 56,
+      "mean_sqi": 0.8196573327384531,
+      "abort_windows": 0,
+      "track_frames": 2034,
+      "mean_iou": 0.4241181245836414,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 4068,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.37,
+          "scored": true,
+          "mae": 4.652277726431906,
+          "rmse": 5.770388447959829,
+          "r": 0.5870058085902339,
+          "raw_mae": 4.730252649272272,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject22",
+      "frames": 2032,
+      "fps_file": 29.751,
+      "process_fps": 59.97,
+      "elapsed_s": 33.9,
+      "target_subject": "DATASET_2/subject22",
+      "target_ref_bpm": 103.842,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject31",
+          "ref_bpm": 76.878
+        },
+        {
+          "id": "DATASET_2/subject11",
+          "ref_bpm": 124.695
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 3.672663259854622,
+      "raw_rmse": 10.041029550060305,
+      "raw_r": 0.45767201155108633,
+      "kalman_mae": 6.320268979808437,
+      "kalman_rmse": 15.351477885645426,
+      "kalman_r": 0.2770769775145859,
+      "hr_windows": 56,
+      "mean_sqi": 0.679956621954444,
+      "abort_windows": 0,
+      "track_frames": 2032,
+      "mean_iou": 0.37864461880946804,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 5,
+      "leak_tested": 49,
+      "leak_fraction": 0.10204081632653061,
+      "skipped_visibility": 0,
+      "detections": 4064,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.3,
+          "scored": true,
+          "mae": 0.9413014898149807,
+          "rmse": 1.1350089643198698,
+          "r": 0.8926226578613962,
+          "raw_mae": 0.9453989054109605,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject3",
+      "frames": 1801,
+      "fps_file": 29.548,
+      "process_fps": 63.39,
+      "elapsed_s": 28.4,
+      "target_subject": "DATASET_2/subject3",
+      "target_ref_bpm": 94.014,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject20",
+          "ref_bpm": 128.924
+        },
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 7.448971740774538,
+      "raw_rmse": 11.941781922996295,
+      "raw_r": 0.15738429750912497,
+      "kalman_mae": 6.851208724970354,
+      "kalman_rmse": 12.130571538430535,
+      "kalman_r": 0.07577691555481651,
+      "hr_windows": 49,
+      "mean_sqi": 0.5274841080963565,
+      "abort_windows": 0,
+      "track_frames": 1801,
+      "mean_iou": 0.3574527311548672,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 3,
+      "leak_tested": 48,
+      "leak_fraction": 0.0625,
+      "skipped_visibility": 0,
+      "detections": 3577,
+      "bystanders": {
+        "b1": {
+          "present_s": 60.95,
+          "scored": true,
+          "mae": 2.3938878223717364,
+          "rmse": 3.162267345906469,
+          "r": 0.8455603973556941,
+          "raw_mae": 8.786377265829064,
+          "n": 49,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject30",
+      "frames": 2028,
+      "fps_file": 29.782,
+      "process_fps": 63.38,
+      "elapsed_s": 32.0,
+      "target_subject": "DATASET_2/subject30",
+      "target_ref_bpm": 97.67,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        },
+        {
+          "id": "DATASET_2/subject34",
+          "ref_bpm": 115.966
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.6231064711636782,
+      "raw_rmse": 5.412485787372791,
+      "raw_r": 0.7172402967263252,
+      "kalman_mae": 3.8216863775050944,
+      "kalman_rmse": 8.264181454412485,
+      "kalman_r": 0.579402470318508,
+      "hr_windows": 56,
+      "mean_sqi": 0.6798124540474817,
+      "abort_windows": 0,
+      "track_frames": 2028,
+      "mean_iou": 0.35468711389781266,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 3,
+      "leak_tested": 47,
+      "leak_fraction": 0.06382978723404255,
+      "skipped_visibility": 0,
+      "detections": 4056,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.09,
+          "scored": true,
+          "mae": 3.012532148339582,
+          "rmse": 3.2360099717369857,
+          "r": 0.8624008872725045,
+          "raw_mae": 7.341391157860767,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject34",
+      "frames": 2035,
+      "fps_file": 29.976,
+      "process_fps": 59.91,
+      "elapsed_s": 34.0,
+      "target_subject": "DATASET_2/subject34",
+      "target_ref_bpm": 115.966,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject26",
+          "ref_bpm": 75.813
+        },
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.818440029104914,
+      "raw_rmse": 2.2088949117415018,
+      "raw_r": 0.4489937466710987,
+      "kalman_mae": 1.8168826641064235,
+      "kalman_rmse": 2.2088399919811645,
+      "kalman_r": 0.4488110665823913,
+      "hr_windows": 56,
+      "mean_sqi": 0.772602120501012,
+      "abort_windows": 0,
+      "track_frames": 2035,
+      "mean_iou": 0.3978310661074282,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 4070,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.89,
+          "scored": true,
+          "mae": 21.436599264913053,
+          "rmse": 21.80609171496315,
+          "r": -0.18888469621757462,
+          "raw_mae": 21.437786674094802,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject36",
+      "frames": 2052,
+      "fps_file": 29.907,
+      "process_fps": 64.12,
+      "elapsed_s": 32.0,
+      "target_subject": "DATASET_2/subject36",
+      "target_ref_bpm": 121.142,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject23",
+          "ref_bpm": 61.382
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.516535690893331,
+      "raw_rmse": 3.081626955694292,
+      "raw_r": 0.9521128009770189,
+      "kalman_mae": 2.5246149248043506,
+      "kalman_rmse": 3.091919483691367,
+      "kalman_r": 0.9515441559685056,
+      "hr_windows": 57,
+      "mean_sqi": 0.842858941156622,
+      "abort_windows": 0,
+      "track_frames": 2052,
+      "mean_iou": 0.3951941270872147,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 57,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 4104,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.61,
+          "scored": true,
+          "mae": 1.8284747198821858,
+          "rmse": 2.669829186194947,
+          "r": 0.9140156424478602,
+          "raw_mae": 1.8421041054867011,
+          "n": 57,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject42",
+      "frames": 2042,
+      "fps_file": 29.948,
+      "process_fps": 64.79,
+      "elapsed_s": 31.5,
+      "target_subject": "DATASET_2/subject42",
+      "target_ref_bpm": 97.341,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject8",
+          "ref_bpm": 112.574
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.234574881411576,
+      "raw_rmse": 1.29967368958164,
+      "raw_r": 0.9949515943076894,
+      "kalman_mae": 1.2364414947947737,
+      "kalman_rmse": 1.302415322945576,
+      "kalman_r": 0.9948711401196442,
+      "hr_windows": 57,
+      "mean_sqi": 0.9093213929084389,
+      "abort_windows": 0,
+      "track_frames": 2042,
+      "mean_iou": 0.39474433780719753,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 20,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 4084,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.18,
+          "scored": true,
+          "mae": 0.7785744145068357,
+          "rmse": 1.006538895291899,
+          "r": 0.94064154853637,
+          "raw_mae": 0.80314713658253,
+          "n": 57,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject48",
+      "frames": 1956,
+      "fps_file": 28.768,
+      "process_fps": 67.29,
+      "elapsed_s": 29.1,
+      "target_subject": "DATASET_2/subject48",
+      "target_ref_bpm": 87.782,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject24",
+          "ref_bpm": 109.582
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 14.425259775724768,
+      "raw_rmse": 15.26589650578807,
+      "raw_r": 0.015901601886738465,
+      "kalman_mae": 15.395303486374175,
+      "kalman_rmse": 16.26587821475141,
+      "kalman_r": -0.1712798729793157,
+      "hr_windows": 29,
+      "mean_sqi": 0.532380994974763,
+      "abort_windows": 0,
+      "track_frames": 1956,
+      "mean_iou": 0.30401789264433987,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 0.6998977505112475,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 15,
+      "leak_tested": 29,
+      "leak_fraction": 0.5172413793103449,
+      "skipped_visibility": 0,
+      "detections": 3669,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.99,
+          "scored": true,
+          "mae": 8.039258380866896,
+          "rmse": 10.404387058723158,
+          "r": 0.7172375990435815,
+          "raw_mae": 8.106740701384771,
+          "n": 54,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_side_by_side",
+      "subject": "subject8",
+      "frames": 2022,
+      "fps_file": 29.888,
+      "process_fps": 65.56,
+      "elapsed_s": 30.8,
+      "target_subject": "DATASET_2/subject8",
+      "target_ref_bpm": 112.574,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject42",
+          "ref_bpm": 97.341
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.8485078416238179,
+      "raw_rmse": 2.3766429306470007,
+      "raw_r": 0.7577627626303683,
+      "kalman_mae": 1.8456922360863566,
+      "kalman_rmse": 2.335673919164397,
+      "kalman_r": 0.7664574555905125,
+      "hr_windows": 56,
+      "mean_sqi": 0.7350810386677962,
+      "abort_windows": 0,
+      "track_frames": 2022,
+      "mean_iou": 0.4039942557766392,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 1,
+      "leak_tested": 32,
+      "leak_fraction": 0.03125,
+      "skipped_visibility": 0,
+      "detections": 4044,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.65,
+          "scored": true,
+          "mae": 1.562624457730492,
+          "rmse": 1.873768889888544,
+          "r": 0.9496868061934064,
+          "raw_mae": 1.5577857536778243,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 0.0,
+          "scored": false,
+          "mae": null,
+          "rmse": null,
+          "r": null,
+          "raw_mae": null,
+          "n": 0,
+          "note": "on screen less than 12s"
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject14",
+      "frames": 1993,
+      "fps_file": 29.372,
+      "process_fps": 47.39,
+      "elapsed_s": 42.1,
+      "target_subject": "DATASET_2/subject14",
+      "target_ref_bpm": 71.744,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        },
+        {
+          "id": "DATASET_2/subject33",
+          "ref_bpm": 116.463
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 12.092871490541796,
+      "raw_rmse": 13.62527018874329,
+      "raw_r": 0.5393077485504802,
+      "kalman_mae": 10.918405342626873,
+      "kalman_rmse": 11.889262844692775,
+      "kalman_r": 0.6689736798896008,
+      "hr_windows": 55,
+      "mean_sqi": 0.6210668612118174,
+      "abort_windows": 0,
+      "track_frames": 1993,
+      "mean_iou": 0.3534716672185041,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 3,
+      "leak_tested": 55,
+      "leak_fraction": 0.05454545454545454,
+      "skipped_visibility": 0,
+      "detections": 5979,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.85,
+          "scored": true,
+          "mae": 2.1561628475179093,
+          "rmse": 2.6972761024643384,
+          "r": 0.9078219543744759,
+          "raw_mae": 2.1334233122409003,
+          "n": 55,
+          "note": null
+        },
+        "b2": {
+          "present_s": 67.85,
+          "scored": true,
+          "mae": 2.161866775189863,
+          "rmse": 2.7002830307806724,
+          "r": 0.730958721771039,
+          "raw_mae": 2.16189278721182,
+          "n": 55,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject18",
+      "frames": 2034,
+      "fps_file": 29.748,
+      "process_fps": 46.69,
+      "elapsed_s": 43.6,
+      "target_subject": "DATASET_2/subject18",
+      "target_ref_bpm": 124.429,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        },
+        {
+          "id": "DATASET_2/subject49",
+          "ref_bpm": 86.506
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 2.6548183957212355,
+      "raw_rmse": 3.009098542946171,
+      "raw_r": 0.9693677696106378,
+      "kalman_mae": 2.6537788779238483,
+      "kalman_rmse": 3.0146561047203853,
+      "kalman_r": 0.9694135690004769,
+      "hr_windows": 56,
+      "mean_sqi": 0.7844289571771075,
+      "abort_windows": 0,
+      "track_frames": 2034,
+      "mean_iou": 0.42258840494073185,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6102,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.37,
+          "scored": true,
+          "mae": 4.464985997083384,
+          "rmse": 5.370449713905841,
+          "r": 0.3710668069894946,
+          "raw_mae": 4.324560391482452,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 68.37,
+          "scored": true,
+          "mae": 1.5184389202916146,
+          "rmse": 2.6402029273573975,
+          "r": 0.7287248758920369,
+          "raw_mae": 1.4931546623736698,
+          "n": 56,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject22",
+      "frames": 2032,
+      "fps_file": 29.751,
+      "process_fps": 46.99,
+      "elapsed_s": 43.2,
+      "target_subject": "DATASET_2/subject22",
+      "target_ref_bpm": 103.842,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject31",
+          "ref_bpm": 76.878
+        },
+        {
+          "id": "DATASET_2/subject11",
+          "ref_bpm": 124.695
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 3.8952153381224783,
+      "raw_rmse": 10.404178931867154,
+      "raw_r": 0.42495782168853663,
+      "kalman_mae": 6.311596451233961,
+      "kalman_rmse": 14.92722114294007,
+      "kalman_r": 0.2880220653732644,
+      "hr_windows": 56,
+      "mean_sqi": 0.6472718740116064,
+      "abort_windows": 0,
+      "track_frames": 2032,
+      "mean_iou": 0.3694534112640237,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 5,
+      "leak_tested": 56,
+      "leak_fraction": 0.08928571428571429,
+      "skipped_visibility": 0,
+      "detections": 6096,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.3,
+          "scored": true,
+          "mae": 3.2413091755923413,
+          "rmse": 6.276754907211341,
+          "r": 0.4509419999912317,
+          "raw_mae": 7.16859812094984,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 68.3,
+          "scored": true,
+          "mae": 2.8420506054654338,
+          "rmse": 6.353300663189264,
+          "r": 0.6033532038366711,
+          "raw_mae": 6.597538528845709,
+          "n": 56,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject3",
+      "frames": 1801,
+      "fps_file": 29.548,
+      "process_fps": 46.85,
+      "elapsed_s": 38.4,
+      "target_subject": "DATASET_2/subject3",
+      "target_ref_bpm": 94.014,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject20",
+          "ref_bpm": 128.924
+        },
+        {
+          "id": "DATASET_1/8-gt",
+          "ref_bpm": 64.525
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 3.3643663342455588,
+      "raw_rmse": 5.385068346766116,
+      "raw_r": 0.7815069181884134,
+      "kalman_mae": 3.507886362679582,
+      "kalman_rmse": 5.48401962407122,
+      "kalman_r": 0.7680343901394655,
+      "hr_windows": 49,
+      "mean_sqi": 0.6598267472021013,
+      "abort_windows": 0,
+      "track_frames": 1801,
+      "mean_iou": 0.35284183130374963,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 49,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 5403,
+      "bystanders": {
+        "b1": {
+          "present_s": 60.95,
+          "scored": true,
+          "mae": 2.600187956525385,
+          "rmse": 3.4011815128659513,
+          "r": 0.8307507536884404,
+          "raw_mae": 2.542489995681803,
+          "n": 49,
+          "note": null
+        },
+        "b2": {
+          "present_s": 60.95,
+          "scored": true,
+          "mae": 3.78050485224047,
+          "rmse": 4.925161045402231,
+          "r": 0.5925356117415442,
+          "raw_mae": 3.8082988460912586,
+          "n": 49,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject30",
+      "frames": 2028,
+      "fps_file": 29.782,
+      "process_fps": 46.15,
+      "elapsed_s": 43.9,
+      "target_subject": "DATASET_2/subject30",
+      "target_ref_bpm": 97.67,
+      "bystander_ids": [
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        },
+        {
+          "id": "DATASET_2/subject34",
+          "ref_bpm": 115.966
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.992174256756705,
+      "raw_rmse": 2.3209523275231962,
+      "raw_r": 0.96610254812983,
+      "kalman_mae": 2.0003919694469454,
+      "kalman_rmse": 2.3323027211152425,
+      "kalman_r": 0.9658321812475853,
+      "hr_windows": 56,
+      "mean_sqi": 0.7299098256494766,
+      "abort_windows": 0,
+      "track_frames": 2028,
+      "mean_iou": 0.3676886923216035,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6084,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.09,
+          "scored": true,
+          "mae": 3.448410100965274,
+          "rmse": 4.227870152562279,
+          "r": 0.5190572123420303,
+          "raw_mae": 3.16525321112256,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 68.09,
+          "scored": true,
+          "mae": 1.9647285651987292,
+          "rmse": 4.391546690911407,
+          "r": 0.5489401391151306,
+          "raw_mae": 1.999943925243159,
+          "n": 56,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject34",
+      "frames": 2035,
+      "fps_file": 29.976,
+      "process_fps": 46.42,
+      "elapsed_s": 43.8,
+      "target_subject": "DATASET_2/subject34",
+      "target_ref_bpm": 115.966,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject26",
+          "ref_bpm": 75.813
+        },
+        {
+          "id": "DATASET_2/subject30",
+          "ref_bpm": 97.67
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.914325215929289,
+      "raw_rmse": 2.2430840648668227,
+      "raw_r": 0.4848795148486034,
+      "kalman_mae": 1.9153079834597053,
+      "kalman_rmse": 2.243866285684567,
+      "kalman_r": 0.48518813683469403,
+      "hr_windows": 56,
+      "mean_sqi": 0.7378446401310399,
+      "abort_windows": 0,
+      "track_frames": 2035,
+      "mean_iou": 0.37596172378318166,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6105,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.89,
+          "scored": true,
+          "mae": 21.66283365933351,
+          "rmse": 22.133232935888174,
+          "r": -0.35667982737477816,
+          "raw_mae": 24.101195860477194,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 67.89,
+          "scored": true,
+          "mae": 1.8156138154865573,
+          "rmse": 2.8182734293288916,
+          "r": 0.9061321650021958,
+          "raw_mae": 1.8435562557425278,
+          "n": 56,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject36",
+      "frames": 2052,
+      "fps_file": 29.907,
+      "process_fps": 47.29,
+      "elapsed_s": 43.4,
+      "target_subject": "DATASET_2/subject36",
+      "target_ref_bpm": 121.142,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject23",
+          "ref_bpm": 61.382
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 8.415178723246882,
+      "raw_rmse": 14.694862471438046,
+      "raw_r": 0.3351531583286974,
+      "kalman_mae": 5.412471659216195,
+      "kalman_rmse": 7.8959825667150625,
+      "kalman_r": 0.5745808380772912,
+      "hr_windows": 57,
+      "mean_sqi": 0.5294447768935635,
+      "abort_windows": 2,
+      "track_frames": 2052,
+      "mean_iou": 0.42000345986984866,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 57,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6010,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.61,
+          "scored": true,
+          "mae": 1.8442026947412302,
+          "rmse": 2.6414256993307688,
+          "r": 0.9164678503354771,
+          "raw_mae": 1.857457893478704,
+          "n": 57,
+          "note": null
+        },
+        "b2": {
+          "present_s": 68.61,
+          "scored": true,
+          "mae": 3.113281019065898,
+          "rmse": 3.404186609543582,
+          "r": 0.7970829776275294,
+          "raw_mae": 3.117428378681574,
+          "n": 57,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject42",
+      "frames": 2042,
+      "fps_file": 29.948,
+      "process_fps": 46.94,
+      "elapsed_s": 43.5,
+      "target_subject": "DATASET_2/subject42",
+      "target_ref_bpm": 97.341,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject8",
+          "ref_bpm": 112.574
+        },
+        {
+          "id": "DATASET_1/11-gt",
+          "ref_bpm": 76.521
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.1975798841812533,
+      "raw_rmse": 1.2458043163959422,
+      "raw_r": 0.9967680922154771,
+      "kalman_mae": 1.200133777245755,
+      "kalman_rmse": 1.2485468348359126,
+      "kalman_r": 0.9967144071097432,
+      "hr_windows": 57,
+      "mean_sqi": 0.8918114614914936,
+      "abort_windows": 0,
+      "track_frames": 2042,
+      "mean_iou": 0.4230627244959002,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 57,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6126,
+      "bystanders": {
+        "b1": {
+          "present_s": 68.18,
+          "scored": true,
+          "mae": 1.3030416882843427,
+          "rmse": 1.7464539759705273,
+          "r": 0.8701426978886752,
+          "raw_mae": 1.2521081854974123,
+          "n": 57,
+          "note": null
+        },
+        "b2": {
+          "present_s": 68.18,
+          "scored": true,
+          "mae": 3.4064984170001176,
+          "rmse": 3.64269789986674,
+          "r": 0.8486665111205949,
+          "raw_mae": 3.3863655635768612,
+          "n": 57,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject48",
+      "frames": 1956,
+      "fps_file": 28.768,
+      "process_fps": 47.35,
+      "elapsed_s": 41.3,
+      "target_subject": "DATASET_2/subject48",
+      "target_ref_bpm": 87.782,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject24",
+          "ref_bpm": 109.582
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 13.35103968082666,
+      "raw_rmse": 13.389633915061998,
+      "raw_r": 0.8549788043437623,
+      "kalman_mae": 13.364035262077424,
+      "kalman_rmse": 13.404430159495426,
+      "kalman_r": 0.8459145218111457,
+      "hr_windows": 54,
+      "mean_sqi": 0.6717450770486011,
+      "abort_windows": 0,
+      "track_frames": 1956,
+      "mean_iou": 0.355440363180869,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 16,
+      "leak_tested": 54,
+      "leak_fraction": 0.2962962962962963,
+      "skipped_visibility": 0,
+      "detections": 5868,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.99,
+          "scored": true,
+          "mae": 9.331173699795976,
+          "rmse": 11.430380311281892,
+          "r": 0.6820687249921848,
+          "raw_mae": 9.031009202005013,
+          "n": 54,
+          "note": null
+        },
+        "b2": {
+          "present_s": 67.99,
+          "scored": true,
+          "mae": 3.197138156615036,
+          "rmse": 4.7494488164424356,
+          "r": -0.18675644735925467,
+          "raw_mae": 5.129127229132264,
+          "n": 54,
+          "note": null
+        }
+      }
+    },
+    {
+      "layout": "C3_three_face",
+      "subject": "subject8",
+      "frames": 2022,
+      "fps_file": 29.888,
+      "process_fps": 47.16,
+      "elapsed_s": 42.9,
+      "target_subject": "DATASET_2/subject8",
+      "target_ref_bpm": 112.574,
+      "bystander_ids": [
+        {
+          "id": "DATASET_2/subject42",
+          "ref_bpm": 97.341
+        },
+        {
+          "id": "DATASET_2/subject12",
+          "ref_bpm": 66.478
+        }
+      ],
+      "init_source": "tracks.csv row 0",
+      "target_locked": true,
+      "target_id_changes": 0,
+      "raw_mae": 1.7573222123930567,
+      "raw_rmse": 2.084965396283428,
+      "raw_r": 0.8229620795174472,
+      "kalman_mae": 1.76077773295221,
+      "kalman_rmse": 2.0771379277746607,
+      "kalman_r": 0.8246739890761916,
+      "hr_windows": 56,
+      "mean_sqi": 0.7075626182034103,
+      "abort_windows": 0,
+      "track_frames": 2022,
+      "mean_iou": 0.4183104655838148,
+      "recall_iou_0.5": 0.0,
+      "recall_iou_0.3": 1.0,
+      "center_inside": 1.0,
+      "swap_frames": 0,
+      "leak_windows": 0,
+      "leak_tested": 56,
+      "leak_fraction": 0.0,
+      "skipped_visibility": 0,
+      "detections": 6066,
+      "bystanders": {
+        "b1": {
+          "present_s": 67.65,
+          "scored": true,
+          "mae": 1.4471353850886433,
+          "rmse": 1.8224147919544444,
+          "r": 0.9478495781436426,
+          "raw_mae": 1.4419534710816215,
+          "n": 56,
+          "note": null
+        },
+        "b2": {
+          "present_s": 67.65,
+          "scored": true,
+          "mae": 2.0641951344229854,
+          "rmse": 2.822307494772035,
+          "r": 0.2924706642969539,
+          "raw_mae": 2.5186688507328903,
+          "n": 56,
+          "note": null
+        }
+      }
+    }
+  ]
+}

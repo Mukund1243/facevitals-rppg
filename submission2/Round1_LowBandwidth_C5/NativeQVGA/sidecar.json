@@ -1,0 +1,72 @@
+{
+  "constraint_id": "C4C5_lowres_lowfps",
+  "label": null,
+  "source_video": "/Volumes/My Passport/UBFC/DATASET_2/subject3/vid.avi",
+  "output_video": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4C5_lowres_lowfps/DATASET_2/subject3/vid.mp4",
+  "ground_truth_source": "/Volumes/My Passport/UBFC/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_copy": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4C5_lowres_lowfps/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_sha256": "3379a3558fe94e66a8f2fa7133d975d4b474dc70f7337b1b1cfca58194bb9469",
+  "ground_truth_unchanged": true,
+  "frames_in": 1801,
+  "frames_out": 601,
+  "source_frames_ffprobe": 1801,
+  "fps_in": {
+    "rational": "29548271/1000000",
+    "float": 29.548271
+  },
+  "fps_out": {
+    "avg_frame_rate": "998899/101417",
+    "float": 9.849424
+  },
+  "width": 320,
+  "height": 240,
+  "duration_out_s": 61.018799,
+  "size_bytes": 3025121,
+  "bit_rate_bps": 395556,
+  "params": {
+    "down_width": 320,
+    "down_height": 240,
+    "down_interp": "cv2.INTER_AREA",
+    "upscale": false,
+    "keep_every": 3,
+    "timing": "CFR 10 fps after native 320x240 downsample",
+    "bitrate_kbps": 400,
+    "maxrate_kbps": 400,
+    "bufsize_kbps": 800,
+    "gop_frames": 100,
+    "codec": "libx264",
+    "pix_fmt": "yuv420p"
+  },
+  "random_seed": null,
+  "encoder": {
+    "args": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-b:v",
+      "400k",
+      "-maxrate",
+      "400k",
+      "-bufsize",
+      "800k",
+      "-pix_fmt",
+      "yuv420p",
+      "-g",
+      "100",
+      "-keyint_min",
+      "100",
+      "-sc_threshold",
+      "0"
+    ],
+    "container": "mp4"
+  },
+  "face_missing_frames": null,
+  "hr_reference_note": "Heart-rate reference is the contact PPG waveform, not the oximeter display column.",
+  "illuminance_note": null,
+  "created_utc": "2026-12-05T06:22:08.626545+00:00",
+  "timestamps_csv": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4C5_lowres_lowfps/DATASET_2/subject3/timestamps.csv",
+  "kept_frames": 601,
+  "kept_ratio": 0.3337,
+  "note": "Stride-3 frame, then 320x240 with no upscale. video_time_s = src_frame_index / fps_in."
+}

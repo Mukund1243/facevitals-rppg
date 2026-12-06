@@ -1,0 +1,68 @@
+{
+  "constraint_id": "C3_three_face",
+  "label": "COMPOSITE, multi-person C3 recording",
+  "source_video": "/Volumes/My Passport/UBFC/DATASET_2/subject3/vid.avi",
+  "output_video": "/Volumes/My Passport/UBFC/CONSTRAINTS/C3_three_face/DATASET_2/subject3/vid.mp4",
+  "ground_truth_source": "/Volumes/My Passport/UBFC/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_copy": "/Volumes/My Passport/UBFC/CONSTRAINTS/C3_three_face/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_sha256": "3379a3558fe94e66a8f2fa7133d975d4b474dc70f7337b1b1cfca58194bb9469",
+  "ground_truth_unchanged": true,
+  "frames_in": 1801,
+  "frames_out": 1801,
+  "source_frames_ffprobe": 1801,
+  "fps_in": {
+    "rational": "29548271/1000000",
+    "float": 29.548271
+  },
+  "fps_out": {
+    "avg_frame_rate": "796385/26952",
+    "float": 29.548271
+  },
+  "width": 640,
+  "height": 480,
+  "duration_out_s": 60.951113,
+  "size_bytes": 8010423,
+  "bit_rate_bps": 1048429,
+  "params": {
+    "layout": "three_face",
+    "bystanders": 2,
+    "min_hr_gap_bpm": 15,
+    "min_bystander_gap_bpm": 10,
+    "encoder": "libx264 crf 12"
+  },
+  "random_seed": null,
+  "encoder": {
+    "args": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "fast",
+      "-crf",
+      "12",
+      "-pix_fmt",
+      "yuv420p"
+    ],
+    "container": "mp4"
+  },
+  "face_missing_frames": null,
+  "hr_reference_note": "Heart-rate reference is the contact PPG waveform, not the oximeter display column.",
+  "illuminance_note": null,
+  "created_utc": "2026-12-05T13:52:18.711014+00:00",
+  "bystanders": [
+    {
+      "id": "DATASET_2/subject20",
+      "ref_bpm": 128.924
+    },
+    {
+      "id": "DATASET_1/8-gt",
+      "ref_bpm": 64.525
+    }
+  ],
+  "target_ref_bpm": 94.014,
+  "hr_separation_bpm": 29.489,
+  "max_target_overlap": 0.0,
+  "tracks_csv": "/Volumes/My Passport/UBFC/CONSTRAINTS/C3_three_face/DATASET_2/subject3/tracks.csv",
+  "target_init": "/Volumes/My Passport/UBFC/CONSTRAINTS/C3_three_face/DATASET_2/subject3/target_init.json",
+  "bystander_reference_csv": "/Volumes/My Passport/UBFC/CONSTRAINTS/C3_three_face/DATASET_2/subject3/bystander_reference.csv",
+  "note": "Target ground truth is copied unchanged. Bystander PPG is the other subject's contact waveform, looped in time."
+}
