@@ -1,7 +1,6 @@
 """Run multi-face detection, identity tracking, and batched heart-rate estimation.
 
     python multiface_constraint/pipeline.py --video clip.mp4 --init-bbox 48,53,224,374
-    python multiface_constraint/pipeline.py --webcam
 """
 
 import argparse
@@ -169,9 +168,8 @@ def _parse_bbox(text: str | None):
     return tuple(parts)
 
 
-def run_video(pipeline: MultiFaceHRPipeline, source, headless: bool, hop: int):
-    is_file = isinstance(source, Path)
-    capture = cv2.VideoCapture(str(source) if is_file else int(source))
+def run_video(pipeline: MultiFaceHRPipeline, source: Path, headless: bool, hop: int):
+    capture = cv2.VideoCapture(str(source))
     if not capture.isOpened():
         raise SystemExit(f"Could not open {source}")
     fps = capture.get(cv2.CAP_PROP_FPS) or 30.0
@@ -205,17 +203,13 @@ def run_video(pipeline: MultiFaceHRPipeline, source, headless: bool, hop: int):
 
 def main():
     parser = argparse.ArgumentParser(description="Multi-face heart rate")
-    parser.add_argument("--video", type=Path)
-    parser.add_argument("--webcam", type=int, default=None)
+    parser.add_argument("--video", type=Path, required=True)
     parser.add_argument("--init-bbox", default=None, help="x,y,w,h of the designated target on frame 0")
     parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT)
     parser.add_argument("--hop", type=int, default=30)
-    parser.add_argument("--headless", action="store_true")
     args = parser.parse_args()
-    if args.video is None and args.webcam is None:
-        raise SystemExit("Pass --video or --webcam")
     pipeline = MultiFaceHRPipeline(checkpoint=args.checkpoint, init_bbox=_parse_bbox(args.init_bbox))
-    run_video(pipeline, args.video if args.video is not None else args.webcam, args.headless or args.video is not None, args.hop)
+    run_video(pipeline, args.video, headless=True, hop=args.hop)  # files always ran headless
 
 
 if __name__ == "__main__":

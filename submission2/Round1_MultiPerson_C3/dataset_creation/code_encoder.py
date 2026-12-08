@@ -1,4 +1,4 @@
-# build_constraints.py:408-437
+# build_constraints.py:411-440
 class Encoder:
     def __init__(self, path: Path, w: int, h: int, fps: str, enc: list[str], vf: str | None, logf: Path):
         cmd = ["ffmpeg", "-hide_banner", "-nostdin", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24",

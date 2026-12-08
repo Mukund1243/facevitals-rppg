@@ -6,8 +6,8 @@ A low-bitrate fine-tune and 14 training-free methods were tried for <= 500 kbps 
 
 - sha256: `72839aeabfd582c0dda41d872b7ca305eade9c7f307fa732947581b25a5cc72d`
 - Architecture: dilated temporal convolutional network (stage4.PhysicsGroundedTCN), 8 residual blocks,
-  receptive field 1023 samples (34 s at 30 Hz), 204,161 parameters. Input: 28 Stage-3 gated POS channels
-  (7 facial ROIs x 4). Output: a pulse waveform at 30 Hz.
+  receptive field 1023 samples (34 s at 30 Hz), 204,161 parameters. Input: 28 Stage-3 gated channels
+  (7 facial ROIs x [normalised R, G, B, POS]). Output: a pulse waveform at 30 Hz.
 - Loss: Pearson + 0.5 x derivative-Pearson + 0.1 x motion term (experiments/common/losses_extra.py),
   chosen by a pre-set promotion rule on validation (experiments/e04_loss_sweep).
 - Training data: 231 clips, 13,893 windows. UBFC-rPPG Dataset 1 + Dataset 2 training subjects in clean form

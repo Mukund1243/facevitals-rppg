@@ -268,7 +268,7 @@ class MultiFaceTracker:
         return True
 
     def lock_frontal(self, width: int, height: int) -> bool:
-        """Webcam fallback: the centered, front-facing face at startup."""
+        """Fallback without a designated box: the centered, front-facing face at startup."""
         best = None
         best_score = -1.0
         for track in self.tracks.values():

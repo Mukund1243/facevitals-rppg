@@ -3,10 +3,10 @@
   "target_subject": "DATASET_2/subject3",
   "target_ref_bpm": 94.014,
   "target_bbox_xywh": [
-    244,
-    87,
-    231,
-    231
+    192,
+    223,
+    256,
+    249
   ],
   "bystanders": [
     {
@@ -17,5 +17,6 @@
       "id": "DATASET_1/8-gt",
       "ref_bpm": 64.525
     }
-  ]
+  ],
+  "target_bbox_note": "composite-frame box at frame 0 (= tracks.csv row 0), the box process_round1.py uses"
 }

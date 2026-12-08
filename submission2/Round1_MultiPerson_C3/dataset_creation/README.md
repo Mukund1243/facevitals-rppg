@@ -6,8 +6,8 @@ Source: UBFC-rPPG (Dataset 1 + 2). Sources are only read; every derived clip get
 
 ```
 caffeinate -i python supporting_code/build_constraints.py run --passes M --only DATASET_2/subject3 ...
-python constraint_report.py export
-python multiface_constraint/eval_c3.py --source DATASET_2
+python supporting_code/constraint_report.py export
+python supporting_code/multiface_constraint/eval_c3.py --source DATASET_2
 ```
 
 ## Parameters (copied from the code)

@@ -88,6 +88,7 @@ ROI_INDICES = {  # MediaPipe Face Mesh vertex groups, closed polygons over bare 
     "right_malar": [346, 347, 330, 266, 423, 426, 436, 427, 411, 376, 352],
     "mentalis": [200, 421, 428, 396, 175, 171, 208, 201],
 }
+ROI_LANDMARK_IDS = sorted({i for idx in ROI_INDICES.values() for i in idx})  # the ROI vertices kept in roi_data
 SHRINK_FACTOR = 1.0 - np.sqrt(1.0 - 0.15)  # scaling by (1 - SHRINK_FACTOR) cuts polygon area by 15%
 SKIN_REFERENCE_DEFAULT = (128.0, 150.0, 105.0)  # Y, Cr, Cb when no forehead/glabella pixel is usable
 MAX_FILLED_GAP_S = 0.5  # face-loss gaps up to this length count as valid after interpolation
@@ -591,10 +592,19 @@ def waveform_r(prediction: np.ndarray, target: np.ndarray) -> float:
 
 
 # ============================================================================ single-face run
+def roi_fields(landmarks: np.ndarray, roi_rgb: np.ndarray, nose_xy: np.ndarray) -> dict:
+    """roi_data entries shared by every package: per-frame ROI vertex xy, ROI mean RGB, nose tip, live mask."""
+    return {"roi_names": np.array(list(ROI_INDICES), dtype=object),
+            "roi_landmark_indices": {k: np.array(v) for k, v in ROI_INDICES.items()},
+            "landmark_ids": np.array(ROI_LANDMARK_IDS), "landmark_xy_px": landmarks,
+            "roi_mean_rgb": roi_rgb, "nose_xy_px": nose_xy,
+            "roi_live": np.isfinite(roi_rgb).all(axis=2) & (np.nan_to_num(roi_rgb).sum(axis=2) > 0)}
+
+
 def stage1_with_landmarks(video: Path, times: np.ndarray) -> dict:
     """Stage 1 on every frame; also keeps the smoothed landmark xy of every ROI vertex (NaN when no face)."""
     front_end = GeometricOpticalFrontEnd()
-    used = sorted({i for idx in ROI_INDICES.values() for i in idx})
+    used = ROI_LANDMARK_IDS
     n = len(times)
     roi_rgb = np.full((n, 7, 3), np.nan, dtype=np.float32)
     nose_xy = np.full((n, 2), np.nan, dtype=np.float32)
@@ -671,13 +681,9 @@ def single_face(cfg: dict, out: Path, ground_truth: Path) -> dict:
     est, ref = np.array([r["tcn"] for r in rows]), np.array([r["ref"] for r in rows])
     return {
         "facial_video": video_entry(out, info, times),
-        "roi_data": {"roi_names": np.array(list(ROI_INDICES), dtype=object),
-                     "roi_landmark_indices": {k: np.array(v) for k, v in ROI_INDICES.items()},
-                     "landmark_ids": np.array(s1["used"]), "landmark_xy_px": s1["landmarks"],
-                     "roi_mean_rgb": s1["roi_rgb"], "nose_xy_px": s1["nose_xy"],
-                     "roi_live": np.isfinite(s1["roi_rgb"]).all(axis=2) & (np.nan_to_num(s1["roi_rgb"]).sum(axis=2) > 0),
+        "roi_data": {**roi_fields(s1["landmarks"], s1["roi_rgb"], s1["nose_xy"]),
                      "note": "ROI polygon = landmark_xy_px at roi_landmark_indices, shrunk 15% in area (Stage 1). "
-                             "Seven ROIs: forehead, glabella, left/right malar, left/right periocular, nose bridge."},
+                             "Seven ROIs: forehead, glabella, left/right malar, left/right periocular, mentalis (chin)."},
         "reference_signal": {"time_s": contact[0], "ppg": contact[1], "displayed_hr_bpm": contact[2],
                              "window_hr_bpm": ref, "device": "CMS50E pulse oximeter (UBFC-rPPG)",
                              "note": "Reference HR = refined FFT peak of the contact PPG per window."},
@@ -1097,8 +1103,9 @@ class C3Scores:
         return {k: v for k, v in out.items() if v is not None}
 
 
-def run_c3_clip(out: Path) -> tuple[list[dict], list, dict]:
-    """Run the multi-face pipeline over the clip: one HR update per second for the designated target."""
+def run_c3_clip(out: Path) -> tuple[list[dict], list, dict, dict]:
+    """Run the multi-face pipeline over the clip: one HR update per second for the designated target,
+    plus the target's per-frame ROI vertices, ROI mean RGB and nose tip (NaN when it is not tracked)."""
     rows = _read_rows(out / "tracks.csv")
     target_box = next((b for b in (_box(r, "target", "target_valid") for r in rows) if b is not None), None)
     contact = _read_rows(out / "reference_signal.csv")
@@ -1114,6 +1121,9 @@ def run_c3_clip(out: Path) -> tuple[list[dict], list, dict]:
     fps = float(capture.get(cv2.CAP_PROP_FPS) or 30.0)
     pipeline = MultiFaceHRPipeline(target_box, hop_dt=C3_HOP_FRAMES / fps)
     scores, trace, target_boxes = C3Scores(), [], []
+    no_xy = np.full((len(ROI_LANDMARK_IDS), 2), np.nan, dtype=np.float32)
+    no_rgb, no_nose = np.full((len(ROI_INDICES), 3), np.nan, dtype=np.float32), np.full(2, np.nan, dtype=np.float32)
+    landmarks, roi_rgb, nose = [], [], []
     try:
         for index, row in enumerate(rows):
             ok, frame = capture.read()
@@ -1125,6 +1135,11 @@ def run_c3_clip(out: Path) -> tuple[list[dict], list, dict]:
             target = pipeline.target()
             scores.frame(target, pipeline.tracker.target_id, _box(row, "target", "target_valid"), gt_slots)
             target_boxes.append(target.bbox if target is not None else None)
+            on_face = target is not None and target.matched and target.prev_coords is not None
+            sample = target.buffer[-1] if on_face and target.buffer and target.buffer[-1][0] == t else None
+            landmarks.append(target.prev_coords[ROI_LANDMARK_IDS] if on_face else no_xy)
+            roi_rgb.append(sample[1] if sample is not None else no_rgb)  # sampled only while the face is visible
+            nose.append(target.prev_coords[4] if on_face else no_nose)
             result = (target.last_result or {}) if target is not None else {}
             if target is None or target.track_id not in estimates or result.get("filtered_hr") is None:
                 continue
@@ -1136,13 +1151,15 @@ def run_c3_clip(out: Path) -> tuple[list[dict], list, dict]:
     finally:
         capture.release()
         pipeline.close()
-    return trace, target_boxes, scores.summary()
+    rois = roi_fields(np.array(landmarks, dtype=np.float32), np.array(roi_rgb, dtype=np.float32),
+                      np.array(nose, dtype=np.float32))
+    return trace, target_boxes, scores.summary(), rois
 
 
 def multi_face(out: Path) -> dict:
     target = out / "target_video.mp4"
     info = probe(target)
-    trace, boxes, tracking = run_c3_clip(out)
+    trace, boxes, tracking, rois = run_c3_clip(out)
     times = np.array([float(row["video_time_s"]) for row in _read_rows(out / "tracks.csv")])
     contact = np.genfromtxt(out / "reference_signal.csv", delimiter=",", names=True, comments="#")
     t = np.array([w["t"] for w in trace])
@@ -1153,10 +1170,13 @@ def multi_face(out: Path) -> dict:
     box_array = np.array([b if b is not None else (np.nan,) * 4 for b in boxes], dtype=np.float64)
     return {
         "facial_video": video_entry(out, info, times[:info["frames"]]),
-        "roi_data": {"target_bbox_xywh_px": box_array,
+        "roi_data": {**rois, "target_bbox_xywh_px": box_array,
                      "ground_truth_boxes_file": "tracks.csv (target_*, b1_*, b2_* columns per frame)",
-                     "note": "Per-frame box of the designated target's track (NaN when not locked). Its seven "
-                             "ROI polygons come from the same 478 landmarks as the single-face pipeline."},
+                     "note": "Per-frame box of the designated target's track (NaN when not locked). "
+                             "landmark_xy_px, roi_mean_rgb and nose_xy_px are that track's ROI vertices, ROI mean "
+                             "RGB and nose tip per frame (NaN when not tracked or not visible). ROI polygon = "
+                             "landmark_xy_px at roi_landmark_indices, shrunk 15% in area (Stage 1). Seven ROIs: "
+                             "forehead, glabella, left/right malar, left/right periocular, mentalis (chin)."},
         "reference_signal": {"time_s": contact["time_s"], "ppg": contact["ppg"],
                              "displayed_hr_bpm": contact["displayed_hr"], "window_hr_bpm": ref,
                              "bystanders_file": "bystander_reference.csv",
@@ -1182,13 +1202,14 @@ def sha256(path: Path) -> str:
 def probe(video: Path) -> dict:
     out = subprocess.run(
         ["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_frames", "-show_entries",
-         "stream=codec_name,width,height,r_frame_rate,nb_read_frames,pix_fmt:format=duration,bit_rate",
+         "stream=codec_name,width,height,r_frame_rate,avg_frame_rate,nb_read_frames,pix_fmt:format=duration,bit_rate",
          "-of", "json", str(video)], check=True, capture_output=True, text=True)
     info = json.loads(out.stdout)
     stream, fmt = info["streams"][0], info["format"]
     num, den = (int(x) for x in stream["r_frame_rate"].split("/"))
+    avg_num, avg_den = (int(x) for x in stream["avg_frame_rate"].split("/"))
     return {"codec": stream["codec_name"], "width": int(stream["width"]), "height": int(stream["height"]),
-            "nominal_fps": num / den, "frames": int(stream["nb_read_frames"]), "pix_fmt": stream["pix_fmt"],
+            "nominal_fps": num / den, "average_fps": avg_num / avg_den, "frames": int(stream["nb_read_frames"]), "pix_fmt": stream["pix_fmt"],
             "duration_s": float(fmt["duration"]), "bitrate_kbps": float(fmt["bit_rate"]) / 1000.0}
 
 
@@ -1206,7 +1227,7 @@ def place_inputs(source: Path, out: Path) -> None:
         return
     if source.suffix.lower() == ".mp4":
         shutil.copyfile(source, target)  # a constrained clip is scored exactly as generated
-    elif not target.is_file():
+    else:  # always convert: an old target_video.mp4 must not be scored in place of the new source
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(source), "-fps_mode", "passthrough", "-an",
                         *LOSSLESS_RGB, str(target)], check=True)
     for name in EXTRA_FILES:
@@ -1230,9 +1251,11 @@ def ubfc_reference(path: Path, tmp: Path) -> Path:
 def video_entry(out: Path, info: dict, times: np.ndarray) -> dict:
     return {"file": "target_video.mp4", "sha256": sha256(out / "target_video.mp4"), "frames": info["frames"],
             "width": info["width"], "height": info["height"], "nominal_fps": info["nominal_fps"],
-            "codec": info["codec"], "bitrate_kbps": info["bitrate_kbps"], "frame_time_s": times,
+            "average_fps": info["average_fps"], "codec": info["codec"], "bitrate_kbps": info["bitrate_kbps"], "frame_time_s": times,
             "note": "Frames are target_video.mp4 (hash-linked), not embedded: raw RGB frames of a 1-minute "
-                    "VGA clip would make the .mat about 1.7 GB."}
+                    "VGA clip would make the .mat about 1.7 GB. nominal_fps is the stream's nominal rate "
+                    "(ffprobe r_frame_rate); average_fps is frames / duration (avg_frame_rate), which differs "
+                    "for variable-frame-rate clips such as C4 LowFrameRate."}
 
 
 def params_entry(cfg: dict, mat: dict, subject: str, generation: str) -> dict:

@@ -1,4 +1,4 @@
-# build_constraints.py:343-348
+# build_constraints.py:346-351
 def low_fps_kept(n_frames: int, fps: float, seed: int = SEED) -> list[int]:
     cand = np.arange(0, n_frames, C4F_PARAMS["keep_every"])
     window = np.floor(cand / fps / C4F_PARAMS["extra_drop_window_s"]).astype(int)
@@ -6,7 +6,7 @@ def low_fps_kept(n_frames: int, fps: float, seed: int = SEED) -> list[int]:
     dropped = {int(rng.choice(cand[window == w])) for w in np.unique(window)}
     return [int(c) for c in cand if int(c) not in dropped]
 
-# build_constraints.py:359-363
+# build_constraints.py:362-366
 def select_expr(kept: list[int], n_frames: int) -> str:
     stride = C4F_PARAMS["keep_every"]
     dropped = sorted(set(range(0, n_frames, stride)) - set(kept))

@@ -139,7 +139,7 @@ def extract_clip(clip: datasets.Clip, out_path: Path, stage1_out: Path | None = 
     """Extract one clip and write its npz. Returns a log record with timing and coverage.
 
     stage1_out, if given, also keeps the per-frame Stage-1 output (times, roi_rgb, nose_xy; NaN rows
-    where no face was found), which the real-time replay needs."""
+    where no face was found)."""
     start = time.time()
     times, roi_rgb, nose_xy, capture_fps = stage1_rois(clip)
     stage1_s = time.time() - start

@@ -22,9 +22,7 @@ from stage5 import QualityGatedKalmanTracker
 
 FS = 30.0
 WARMUP_SEC = WINDOW / FS + 1.6
-DEFAULT_CHECKPOINT = (
-    ROOT / "experiments" / "_cache" / "checkpoints" / "e04_loss_sweep" / "pair:dpearson+motion__s1.pt"
-)
+DEFAULT_CHECKPOINT = ROOT / "data" / "stage4_final.pt"
 KALMAN = {
     "r_base": 0.05,
     "kappa": 5.0,

@@ -3,7 +3,7 @@
 # Each step must succeed before the next starts. Re-running resumes: every step skips finished work.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-PY=".venv/bin/python"
+PY="${PYTHON:-python}"
 export FACEVITALS_SOURCE_ROOT="${FACEVITALS_DATA:-/Volumes/My Passport}/PURE/AS_UBFC"
 step() { echo "=== $(date '+%H:%M:%S') $*"; }
 
