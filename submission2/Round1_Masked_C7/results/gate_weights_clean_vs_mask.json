@@ -1,0 +1,21 @@
+{
+ "note": "Mean Stage-3 gate weight per ROI over the test clips. Under the mask, weight moves from the covered malar ROIs to the exposed periocular/forehead ROIs (the spec's re-weighting check).",
+ "clean": {
+  "forehead": 0.26490268111228943,
+  "glabella": 0.23377645015716553,
+  "left_periocular": 0.07585014402866364,
+  "right_periocular": 0.07446300983428955,
+  "left_malar": 0.15059088170528412,
+  "right_malar": 0.14263400435447693,
+  "mentalis": 0.05778134986758232
+ },
+ "C7_masked": {
+  "forehead": 0.24289503693580627,
+  "glabella": 0.1862628012895584,
+  "left_periocular": 0.16853269934654236,
+  "right_periocular": 0.15014752745628357,
+  "left_malar": 0.09150996804237366,
+  "right_malar": 0.10483964532613754,
+  "mentalis": 0.05581323429942131
+ }
+}

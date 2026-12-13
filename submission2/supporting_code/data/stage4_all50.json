@@ -1,0 +1,145 @@
+{
+  "epoch": 2,
+  "train_count": 40,
+  "val_count": 10,
+  "train_labels": [
+    "subject13",
+    "d1_6-gt",
+    "subject40",
+    "subject1",
+    "d1_5-gt",
+    "d1_8-gt",
+    "subject44",
+    "subject49",
+    "subject5",
+    "subject16",
+    "subject10",
+    "subject17",
+    "subject27",
+    "subject38",
+    "subject35",
+    "d1_10-gt",
+    "subject47",
+    "subject31",
+    "subject37",
+    "d1_7-gt",
+    "subject33",
+    "subject12",
+    "subject4",
+    "d1_11-gt",
+    "subject24",
+    "d1_12-gt",
+    "subject46",
+    "subject39",
+    "subject26",
+    "subject43",
+    "subject11",
+    "subject25",
+    "subject20",
+    "subject9",
+    "subject23",
+    "d1_after-exercise",
+    "subject45",
+    "subject15",
+    "subject32",
+    "subject41"
+  ],
+  "val_labels": [
+    "subject14",
+    "subject42",
+    "subject34",
+    "subject48",
+    "subject18",
+    "subject8",
+    "subject30",
+    "subject3",
+    "subject36",
+    "subject22"
+  ],
+  "train_loss": 0.3695554008540915,
+  "val_mae": 0.5728843988369299,
+  "val_rmse": 1.0009398512367844,
+  "val_r": 0.956854608141902,
+  "per_clip": {
+    "subject14": {
+      "waveform_r": 0.7274233102798462,
+      "mae": 1.76122575022751,
+      "rmse": 4.173107812094384,
+      "correlation": 0.7716429305717553,
+      "median_bpm": 72.71041274288709,
+      "reference_bpm": 72.34179195557064
+    },
+    "subject42": {
+      "waveform_r": 0.7873709797859192,
+      "mae": 0.3588629656705111,
+      "rmse": 0.45035439265173793,
+      "correlation": 0.9955826258229166,
+      "median_bpm": 97.50630199083899,
+      "reference_bpm": 97.79145624327516
+    },
+    "subject34": {
+      "waveform_r": 0.7978482842445374,
+      "mae": 0.2848228691198245,
+      "rmse": 0.35951868745593735,
+      "correlation": 0.986510223884935,
+      "median_bpm": 116.16322950481234,
+      "reference_bpm": 116.15581966027702
+    },
+    "subject48": {
+      "waveform_r": 0.8321326971054077,
+      "mae": 0.46878635632163934,
+      "rmse": 0.5704038414361192,
+      "correlation": 0.8821252544380406,
+      "median_bpm": 87.55340448356075,
+      "reference_bpm": 87.76288177676226
+    },
+    "subject18": {
+      "waveform_r": 0.776353120803833,
+      "mae": 0.3902412661502509,
+      "rmse": 0.4847619402966289,
+      "correlation": 0.9980600066358362,
+      "median_bpm": 124.16310218468502,
+      "reference_bpm": 124.24829461309524
+    },
+    "subject8": {
+      "waveform_r": 0.8521794080734253,
+      "mae": 0.43299544318761485,
+      "rmse": 0.7733615239159417,
+      "correlation": 0.9713754454142209,
+      "median_bpm": 112.84404261342613,
+      "reference_bpm": 112.17730551119263
+    },
+    "subject30": {
+      "waveform_r": 0.7781413793563843,
+      "mae": 0.45720842405138257,
+      "rmse": 0.5665349804234219,
+      "correlation": 0.9949244834030572,
+      "median_bpm": 99.18501614411834,
+      "reference_bpm": 99.43580845540909
+    },
+    "subject3": {
+      "waveform_r": 0.79926997423172,
+      "mae": 0.8469807754585137,
+      "rmse": 1.7095108173075466,
+      "correlation": 0.9732034702303181,
+      "median_bpm": 93.80613993493388,
+      "reference_bpm": 94.3286854218853
+    },
+    "subject36": {
+      "waveform_r": 0.8670345544815063,
+      "mae": 0.3297254685633788,
+      "rmse": 0.42998290380894577,
+      "correlation": 0.9976675702264952,
+      "median_bpm": 121.53343842809186,
+      "reference_bpm": 121.55154682195925
+    },
+    "subject22": {
+      "waveform_r": 0.7259009480476379,
+      "mae": 0.3979946696186728,
+      "rmse": 0.49186161297718217,
+      "correlation": 0.9974540707914443,
+      "median_bpm": 103.23560389551007,
+      "reference_bpm": 103.6217934334105
+    }
+  }
+}

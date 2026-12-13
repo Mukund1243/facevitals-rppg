@@ -1,0 +1,55 @@
+{
+  "constraint_id": "C4_low_fps",
+  "label": null,
+  "source_video": "/Volumes/My Passport/UBFC/DATASET_2/subject3/vid.avi",
+  "output_video": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4_low_fps/DATASET_2/subject3/vid.mp4",
+  "ground_truth_source": "/Volumes/My Passport/UBFC/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_copy": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4_low_fps/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_sha256": "3379a3558fe94e66a8f2fa7133d975d4b474dc70f7337b1b1cfca58194bb9469",
+  "ground_truth_unchanged": true,
+  "frames_in": 1801,
+  "frames_out": 479,
+  "source_frames_ffprobe": 1801,
+  "fps_in": {
+    "rational": "29548271/1000000",
+    "float": 29.548271
+  },
+  "fps_out": {
+    "avg_frame_rate": "381468415/48459696",
+    "float": 7.87187
+  },
+  "width": 640,
+  "height": 480,
+  "duration_out_s": 60.849584,
+  "size_bytes": 20974451,
+  "bit_rate_bps": 2756415,
+  "params": {
+    "keep_every": 3,
+    "extra_drop_window_s": 0.5,
+    "extra_drops_per_window": 1,
+    "random_seed": 0,
+    "rng": "numpy.random.default_rng(0); one uniformly chosen stride-3 candidate dropped per 0.5 s window",
+    "timing": "VFR: kept frames keep their original video-clock PTS"
+  },
+  "random_seed": 0,
+  "encoder": {
+    "args": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "fast",
+      "-crf",
+      "12",
+      "-pix_fmt",
+      "yuv420p"
+    ],
+    "container": "mp4"
+  },
+  "face_missing_frames": null,
+  "hr_reference_note": "Heart-rate reference is the contact PPG waveform, not the oximeter display column.",
+  "created_utc": "2026-11-11T09:10:24.216135+00:00",
+  "timestamps_csv": "/Volumes/My Passport/UBFC/CONSTRAINTS/C4_low_fps/DATASET_2/subject3/timestamps.csv",
+  "kept_frames": 479,
+  "kept_ratio": 0.266,
+  "note": "Video-clock time of kept frames = src_frame_index / fps_in. No pulse samples invented."
+}

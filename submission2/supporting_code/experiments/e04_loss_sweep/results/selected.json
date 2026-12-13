@@ -1,0 +1,138 @@
+{
+  "l0_mean": 1.7602397819515556,
+  "l0_sd": 0.025441566707340622,
+  "threshold": 1.734798215244215,
+  "screen_val": {
+    "psd_l1": 1.7522789642090286,
+    "mse_z": 1.7399805253573948,
+    "freq_target": 1.854826897224758,
+    "soft_hr": 1.765195763099569,
+    "dpearson": 1.6484189987915554,
+    "sinc": 1.7569962606906468,
+    "ode_smooth": 1.7278164095749045,
+    "motion": 1.6972356888589821,
+    "L3_freq_ce": 1.970144793617317
+  },
+  "promoted": [
+    "dpearson",
+    "motion"
+  ],
+  "winner": "pair:dpearson+motion",
+  "winner_val": 1.6401648306068275,
+  "winner_beats_L1_beyond_noise": true,
+  "final_checkpoint": "experiments/_cache/checkpoints/e04_loss_sweep/pair:dpearson+motion__s1.pt",
+  "final_seed": 1,
+  "wilcoxon_vs_L0": {
+    "L1_deployed": {
+      "clean": {
+        "n": 10,
+        "median_diff": 0.03689540454020748,
+        "p": 0.130859375
+      },
+      "C1_lowlight": {
+        "n": 10,
+        "median_diff": -2.85088510180845,
+        "p": 0.01953125
+      },
+      "C4_compression": {
+        "n": 7,
+        "median_diff": 0.42311420011461864,
+        "p": 0.21875
+      },
+      "C4_low_fps": {
+        "n": 7,
+        "median_diff": -0.3497349876528819,
+        "p": 0.375
+      },
+      "C4_low_resolution": {
+        "n": 10,
+        "median_diff": 0.039741419622476654,
+        "p": 0.275390625
+      },
+      "C7_masked": {
+        "n": 10,
+        "median_diff": 0.0813302572790714,
+        "p": 0.10546875
+      },
+      "pure_test": {
+        "n": 12,
+        "median_diff": 0.017173967885170296,
+        "p": 0.1513671875
+      }
+    },
+    "pair:dpearson+motion": {
+      "clean": {
+        "n": 10,
+        "median_diff": -0.03947688821731546,
+        "p": 0.193359375
+      },
+      "C1_lowlight": {
+        "n": 10,
+        "median_diff": -2.083767152686632,
+        "p": 0.10546875
+      },
+      "C4_compression": {
+        "n": 7,
+        "median_diff": -0.0224330679076733,
+        "p": 0.9375
+      },
+      "C4_low_fps": {
+        "n": 7,
+        "median_diff": -0.017199830297546015,
+        "p": 0.6875
+      },
+      "C4_low_resolution": {
+        "n": 10,
+        "median_diff": -0.03576247530256782,
+        "p": 0.130859375
+      },
+      "C7_masked": {
+        "n": 10,
+        "median_diff": -0.007881891699054289,
+        "p": 0.845703125
+      },
+      "pure_test": {
+        "n": 12,
+        "median_diff": -0.026875586800342452,
+        "p": 0.00927734375
+      }
+    },
+    "L3_freq_ce": {
+      "clean": {
+        "n": 10,
+        "median_diff": 0.1256970247214781,
+        "p": 0.064453125
+      },
+      "C1_lowlight": {
+        "n": 10,
+        "median_diff": -0.5535684906418057,
+        "p": 0.4921875
+      },
+      "C4_compression": {
+        "n": 7,
+        "median_diff": 0.32647091396782835,
+        "p": 0.109375
+      },
+      "C4_low_fps": {
+        "n": 7,
+        "median_diff": -0.2355537879265981,
+        "p": 0.21875
+      },
+      "C4_low_resolution": {
+        "n": 10,
+        "median_diff": 0.14200994765918223,
+        "p": 0.16015625
+      },
+      "C7_masked": {
+        "n": 10,
+        "median_diff": 0.35453539660467825,
+        "p": 0.064453125
+      },
+      "pure_test": {
+        "n": 12,
+        "median_diff": 0.0536876263229866,
+        "p": 0.0341796875
+      }
+    }
+  }
+}

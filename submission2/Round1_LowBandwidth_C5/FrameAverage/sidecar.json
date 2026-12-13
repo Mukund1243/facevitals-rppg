@@ -1,0 +1,69 @@
+{
+  "constraint_id": "C5_lowfps_10_avg",
+  "label": null,
+  "source_video": "/Volumes/My Passport/UBFC/DATASET_2/subject3/vid.avi",
+  "output_video": "/Volumes/My Passport/UBFC/CONSTRAINTS/C5_lowfps_10_avg/DATASET_2/subject3/vid.mp4",
+  "ground_truth_source": "/Volumes/My Passport/UBFC/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_copy": "/Volumes/My Passport/UBFC/CONSTRAINTS/C5_lowfps_10_avg/DATASET_2/subject3/ground_truth.txt",
+  "ground_truth_sha256": "3379a3558fe94e66a8f2fa7133d975d4b474dc70f7337b1b1cfca58194bb9469",
+  "ground_truth_unchanged": true,
+  "frames_in": 1801,
+  "frames_out": 600,
+  "source_frames_ffprobe": 1801,
+  "fps_in": {
+    "rational": "29548271/1000000",
+    "float": 29.548271
+  },
+  "fps_out": {
+    "avg_frame_rate": "998899/101417",
+    "float": 9.849424
+  },
+  "width": 640,
+  "height": 480,
+  "duration_out_s": 60.91727,
+  "size_bytes": 2571912,
+  "bit_rate_bps": 336699,
+  "params": {
+    "group": 3,
+    "aggregate": "mean of 3 source frames, rounded to uint8",
+    "timestamp": "center frame (group_start + 1) / fps_in",
+    "bitrate_kbps": 400,
+    "maxrate_kbps": 400,
+    "bufsize_kbps": 800,
+    "gop_frames": 100,
+    "codec": "libx264",
+    "pix_fmt": "yuv420p"
+  },
+  "random_seed": null,
+  "encoder": {
+    "args": [
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-b:v",
+      "400k",
+      "-maxrate",
+      "400k",
+      "-bufsize",
+      "800k",
+      "-pix_fmt",
+      "yuv420p",
+      "-g",
+      "100",
+      "-keyint_min",
+      "100",
+      "-sc_threshold",
+      "0"
+    ],
+    "container": "mp4"
+  },
+  "face_missing_frames": null,
+  "hr_reference_note": "Heart-rate reference is the contact PPG waveform, not the oximeter display column.",
+  "illuminance_note": null,
+  "created_utc": "2026-12-05T06:22:08.333621+00:00",
+  "timestamps_csv": "/Volumes/My Passport/UBFC/CONSTRAINTS/C5_lowfps_10_avg/DATASET_2/subject3/timestamps.csv",
+  "kept_frames": 600,
+  "kept_ratio": 0.3331,
+  "note": "Mean of three frames. src_frame_index is the center frame; video_time_s = (group_start + 1) / fps_in."
+}

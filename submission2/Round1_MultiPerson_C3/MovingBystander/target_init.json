@@ -1,0 +1,21 @@
+{
+  "designation_rule": "frame 0 target is the source subject named here, not the largest face",
+  "target_subject": "DATASET_2/subject3",
+  "target_ref_bpm": 94.014,
+  "target_bbox_xywh": [
+    244,
+    87,
+    231,
+    231
+  ],
+  "bystanders": [
+    {
+      "id": "DATASET_2/subject20",
+      "ref_bpm": 128.924
+    },
+    {
+      "id": "DATASET_1/8-gt",
+      "ref_bpm": 64.525
+    }
+  ]
+}

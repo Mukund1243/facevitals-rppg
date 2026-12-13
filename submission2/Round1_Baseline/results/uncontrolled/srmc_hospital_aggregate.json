@@ -1,0 +1,93 @@
+{
+ "note": "Organiser's Sri Ramachandra hospital recordings, zero-shot, aggregate only (no IDs, names or video). Labels are one spot pulse-oximeter reading per video, so MAE is per video, not per window. 'constant' predicts the training-fold mean PR for everyone.",
+ "final_model": {
+  "mae": 15.284721867620883,
+  "rmse": 20.31729747561073,
+  "r": 0.138272088515081,
+  "ba_bias": 3.896506414896308,
+  "ba_loa_low": -35.253992131209785,
+  "ba_loa_high": 43.0470049610024
+ },
+ "final_model_kalman_mae": 19.01772497350129,
+ "pos_mae": 28.95952306389656,
+ "slices": {
+  "all": {
+   "n": 289,
+   "final": 15.284721867620883,
+   "constant": 12.431516660086382,
+   "final_r": 0.138272088515081
+  },
+  "skin:dark": {
+   "n": 96,
+   "final": 17.918876533183,
+   "constant": 12.132324281158082,
+   "final_r": 0.003997565632091024
+  },
+  "skin:medium": {
+   "n": 132,
+   "final": 13.26345547509325,
+   "constant": 12.3718417460359,
+   "final_r": 0.31185591091771364
+  },
+  "skin:fair": {
+   "n": 61,
+   "final": 15.513054915484568,
+   "constant": 13.031509398312295,
+   "final_r": 0.17444800655699993
+  },
+  "light:Bright": {
+   "n": 21,
+   "final": 13.576286147874013,
+   "constant": 16.127892500426256,
+   "final_r": 0.3546470757854029
+  },
+  "light:Med": {
+   "n": 45,
+   "final": 15.084511596185168,
+   "constant": 10.826713844393545,
+   "final_r": -0.012406713393596485
+  },
+  "light:Dim": {
+   "n": 45,
+   "final": 13.876071637605229,
+   "constant": 15.41299270439421,
+   "final_r": 0.41584781872008625
+  },
+  "normal": {
+   "n": 192,
+   "final": 15.216799550298196,
+   "constant": 11.790298880545793,
+   "final_r": 0.11783242943488856
+  },
+  "abnormal": {
+   "n": 97,
+   "final": 15.419166042115279,
+   "constant": 13.700731234022395,
+   "final_r": 0.2647800178475605
+  }
+ },
+ "age_bands_mov": {
+  "18-40": {
+   "n": 117,
+   "final": 14.296163964158184,
+   "constant": 13.067596635461118
+  },
+  "41-60": {
+   "n": 46,
+   "final": 17.836939212500063,
+   "constant": 13.011132685379893
+  },
+  ">60": {
+   "n": 37,
+   "final": 14.30756728474372,
+   "constant": 13.609280593782463
+  }
+ },
+ "snr": {
+  "clips": 289,
+  "tcn_median_db": -7.689612024699627,
+  "pos_median_db": -9.91128483451021,
+  "tcn_share_above_0db": 0.02422145328719723,
+  "pos_share_above_0db": 0.0034602076124567475
+ }
+}
